@@ -599,7 +599,7 @@ class PluginJoker extends RegistrarPlugin
 
         foreach ($params['records'] as $record) {
             if ($record && $record["address"] && $record["type"] != 'MXE') {
-                $dnsrecords[] = (empty($record["hostname"]) ? '@' : $record["hostname"]) . " {$record["type"]} " . ($record["type"] == "MX" && isset($record["priority"]) ? $record["priority"] : 0) . " " . ($record["type"] == "TXT" ? '"' : '') . $record["address"] . ($record["type"] == "TXT" ? '"' : '') . " 86400 0 0";
+                $dnsrecords[] = (empty($record["hostname"]) ? '@' : $record["hostname"]) . " {$record['type']} " . ($record["type"] == "MX" && isset($record["priority"]) ? $record["priority"] : 0) . " " . ($record["type"] == "TXT" ? '"' : '') . $record["address"] . ($record["type"] == "TXT" ? '"' : '') . " 86400 0 0";
             }
         }
 
